@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local test artifacts
+attachments/
+_AUDIT_REPORT.md
+_AUDIT_FIXES.json
+_BACKUP_*/
+
+# Skill-specific
+SKILL.md.bak
+SKILL.md.*.bak

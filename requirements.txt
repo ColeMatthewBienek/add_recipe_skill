@@ -1,0 +1,5 @@
+requests>=2.31
+beautifulsoup4>=4.12
+Pillow>=10.0
+# Optional — only if you paste iPhone HEIC images
+pillow-heif>=0.13
